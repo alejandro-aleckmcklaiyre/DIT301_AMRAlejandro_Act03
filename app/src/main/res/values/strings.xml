@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">ProfileUI</string>
+    <string name="profile_bio">
+            <b>Simple ideas. Strong impact.</b>
+            A creative mind who believes that the best ideas don’t need to be loud to be powerful.
+            I turn simple concepts into meaningful designs and experiences that inspire, connect,
+            and make an impact.
+    </string>
+    <string name="edit">Edit</string>
+    <string name="username">Aleck Alejandro</string>
+</resources>
